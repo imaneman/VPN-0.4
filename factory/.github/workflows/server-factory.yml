@@ -21,13 +21,26 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Probe Global Servers & Build 20 Balanced Shards
+      - name: Install Official Xray-core (Linux) for Real Clean-IP Probing
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          API_URL="https://api.github.com/repos/XTLS/Xray-core/releases/latest"
+          DL_URL=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "$API_URL" \
+            | python3 -c "import sys, json; r=json.load(sys.stdin); print(next(a['browser_download_url'] for a in r['assets'] if a['name'] == 'Xray-linux-64.zip'))")
+          curl -fSL "$DL_URL" -o /tmp/xray.zip
+          unzip -qo /tmp/xray.zip xray -d /usr/local/bin/
+          chmod +x /usr/local/bin/xray
+          xray version
+
+      - name: Probe Global Servers, Verify Clean-IPs & Build 20 Shards (1,200+ Nodes)
         run: python3 factory/build_shards.py
 
-      - name: Commit & Publish Updated Shards
+      - name: Commit & Publish Updated Shards + Clean-IP List
         run: |
           git config user.name "VPN-0.4 Factory Bot"
           git config user.email "factory@vpn04.local"
           git add configs/
-          git diff --staged --quiet || git commit -m "chore: refresh 20 verified server shards"
+          git diff --staged --quiet || git commit -m "chore: refresh 1200 verified nodes + clean-ip list"
           git push
