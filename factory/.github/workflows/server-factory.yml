@@ -1,0 +1,33 @@
+name: VPN-0.4 Server Factory (Every 2 Hours)
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-shards:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe Global Servers & Build 20 Balanced Shards
+        run: python3 factory/build_shards.py
+
+      - name: Commit & Publish Updated Shards
+        run: |
+          git config user.name "VPN-0.4 Factory Bot"
+          git config user.email "factory@vpn04.local"
+          git add configs/
+          git diff --staged --quiet || git commit -m "chore: refresh 20 verified server shards"
+          git push
