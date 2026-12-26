@@ -1,8 +1,10 @@
 {
-  "version": 41,
-  "updated_at": "2026-12-26T20:17:05Z",
-  "total_verified": 300,
+  "version": 42,
+  "updated_at": "2026-12-26T21:06:33Z",
+  "total_verified": 395,
+  "clean_ai_verified": 0,
   "shard_count": 20,
+  "clean_premium_url": "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/clean_premium.txt",
   "shards": [
     "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_0.txt",
     "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_1.txt",
