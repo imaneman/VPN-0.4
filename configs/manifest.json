@@ -1,0 +1,28 @@
+{
+  "version": 41,
+  "updated_at": "2026-12-26T05:33:52Z",
+  "total_verified": 300,
+  "shard_count": 20,
+  "shards": [
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_0.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_1.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_2.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_3.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_4.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_5.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_6.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_7.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_8.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_9.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_10.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_11.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_12.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_13.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_14.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_15.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_16.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_17.txt",
+    "https://gcore.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_18.txt",
+    "https://fastly.jsdelivr.net/gh/imaneman/VPN-0.4@main/configs/shard_19.txt"
+  ]
+}
